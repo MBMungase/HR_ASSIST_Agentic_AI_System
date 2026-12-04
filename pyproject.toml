@@ -1,0 +1,22 @@
+[project]
+name = "atliq-hr-assit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "mahendramungase@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "email-sender>=1.2",
+    "mcp[cli]>=2.3.0",
+    "pydantic>=2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+atliq-hr-assit = "atliq_hr_assit:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
